@@ -1,0 +1,6 @@
+# Audit reports hold private file contents. They never belong in this repository.
+ai-audit-reports/
+report.json
+
+__pycache__/
+*.pyc
